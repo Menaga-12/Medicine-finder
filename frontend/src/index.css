@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Inter', sans-serif; background: #ffffff; color: #16232B; }
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; }
+input, textarea { font-family: inherit; }
+::selection { background: #1F8A7033; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@media (max-width: 760px) {
+  .mf-nav { display: none !important; }
+  .mf-search-grid { grid-template-columns: 1fr !important; }
+  .mf-detail-grid { grid-template-columns: 1fr !important; }
+}
